@@ -1,0 +1,17 @@
+{
+  "type": "Resource",
+  "id": "spell_force_weapon_2024",
+  "name": "Force Weapon",
+  "plural": "Force Weapons",
+  "core": false,
+  "stats": {
+    "level": 0,
+    "school": "Transmutation",
+    "casting_time": "1 Action",
+    "range": "5 feet",
+    "components": "V, S",
+    "duration": "Instantaneous",
+    "classes": ["class_warmage_2024"],
+    "description": "You conjure a blade of shimmering force and make a melee spell attack against a creature within 5 feet. On a hit, the target takes 1d10 Force damage. Until the start of your next turn, you can use this blade to make Opportunity Attacks."
+  }
+}
