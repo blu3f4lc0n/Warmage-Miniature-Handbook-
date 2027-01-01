@@ -1,0 +1,120 @@
+{
+  "type": "Resource",
+  "id": "class_warmage_2024",
+  "name": "Warmage",
+  "plural": "Warmages",
+  "core": false,
+  "stats": {
+    "description": "A tactical spellcaster who masters cantrips and arcane tricks rather than leveled spell slots.",
+    "hit_die": "d8",
+    "primary_ability": ["Intelligence"],
+    "saving_throws": ["Constitution", "Intelligence"],
+    "armor_proficiencies": ["Light Armor"],
+    "weapon_proficiencies": ["Simple Weapons"],
+    "tool_proficiencies": ["One Gaming Set"],
+    "skill_choices": {
+      "choose": 2,
+      "from": [
+        "Acrobatics",
+        "Animal Handling",
+        "Arcana",
+        "Athletics",
+        "History",
+        "Investigation",
+        "Medicine",
+        "Perception",
+        "Survival"
+      ]
+    },
+    "starting_equipment": [
+      "Leather Armor",
+      "Dagger",
+      "Arcane Focus (Staff)",
+      "Gaming Set",
+      "Explorer's Pack",
+      "22 GP"
+    ],
+    "spellcasting": {
+      "ability": "Intelligence",
+      "focus": "Arcane Focus",
+      "cantrips_known": [4, 4, 5, 5, 6, 6, 6, 6, 7, 7, 7, 7, 8, 8, 8, 8, 9, 9, 9, 10],
+      "spell_slots": {
+        "1": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      }
+    },
+    "subclass_level": 3,
+    "subclass_title": "Warmage House",
+    "features": [
+      {
+        "level": 1,
+        "name": "Arcane Initiation",
+        "description": "Choose a training style: Self-Taught (learn Fire Bolt and Light cantrips plus 1 skill) or Survivalist (learn Druidcraft and Shillelagh cantrips plus Survival). These bonus cantrips do not count against your cantrips known."
+      },
+      {
+        "level": 1,
+        "name": "Warmage Edge",
+        "description": "Once per turn, add your Intelligence modifier to one damage roll of a Warmage cantrip. Starting at level 5, add 1 extra damage die to your Warmage cantrips (increasing to 2 extra dice at level 11, 3 at level 17, and 4 at level 20)."
+      },
+      {
+        "level": 2,
+        "name": "Reliable Cantrip",
+        "description": "Your Warmage cantrips deal half damage even when a target succeeds on its saving throw or you miss with an attack roll."
+      },
+      {
+        "level": 2,
+        "name": "Warmage Tricks",
+        "description": "You learn 2 Warmage Tricks that modify your cantrips or defenses. You learn additional Tricks at levels 3, 5, 7, 9, 11, 13, 15, and 17 (up to 10 total)."
+      },
+      {
+        "level": 3,
+        "name": "Warmage Subclass",
+        "description": "Choose a Warmage House archetype, granting features at levels 3, 7, 10, 15, and 18."
+      },
+      {
+        "level": 4,
+        "name": "Ability Score Improvement",
+        "description": "Increase one ability score by 2, two scores by 1, or take a Feat."
+      },
+      {
+        "level": 5,
+        "name": "Arcane Surge",
+        "description": "Twice per Long Rest (3 times at level 11; regain 1 use on a Short Rest), you can double all damage dice rolled for a Warmage cantrip."
+      },
+      {
+        "level": 6,
+        "name": "Tactical Insight",
+        "description": "Add your Intelligence modifier to non-Intelligence saving throws you make against spells and other magical effects."
+      },
+      {
+        "level": 8,
+        "name": "Ability Score Improvement",
+        "description": "Increase one ability score by 2, two scores by 1, or take a Feat."
+      },
+      {
+        "level": 12,
+        "name": "Ability Score Improvement",
+        "description": "Increase one ability score by 2, two scores by 1, or take a Feat."
+      },
+      {
+        "level": 14,
+        "name": "Strategic Deflection",
+        "description": "Use your Reaction to deflect incoming ranged weapon attacks or ranged spell attacks targeting you."
+      },
+      {
+        "level": 16,
+        "name": "Ability Score Improvement",
+        "description": "Increase one ability score by 2, two scores by 1, or take a Feat."
+      },
+      {
+        "level": 19,
+        "name": "Epic Boon",
+        "description": "You gain an Epic Boon feat or another feat of your choice."
+      },
+      {
+        "level": 20,
+        "name": "Master Warmage",
+        "description": "You achieve total mastery over cantrips and Warmage Tricks, maximizing your tactical arcane output."
+      }
+    ]
+  }
+}
