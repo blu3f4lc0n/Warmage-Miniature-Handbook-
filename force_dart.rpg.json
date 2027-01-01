@@ -1,0 +1,17 @@
+{
+  "type": "Resource",
+  "id": "spell_force_dart_2024",
+  "name": "Force Dart",
+  "plural": "Force Darts",
+  "core": false,
+  "stats": {
+    "level": 0,
+    "school": "Evocation",
+    "casting_time": "1 Action",
+    "range": "120 feet",
+    "components": "V, S",
+    "duration": "Instantaneous",
+    "classes": ["class_warmage_2024"],
+    "description": "You fling a dart of pure magical force at a creature within range. Make a ranged spell attack. On a hit, the target takes 1d10 Force damage. (Damage scales automatically via Warmage Edge)."
+  }
+}
