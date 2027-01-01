@@ -1,0 +1,17 @@
+{
+  "type": "Resource",
+  "id": "spell_lightning_arc_2024",
+  "name": "Lightning Arc",
+  "plural": "Lightning Arcs",
+  "core": false,
+  "stats": {
+    "level": 0,
+    "school": "Evocation",
+    "casting_time": "1 Action",
+    "range": "60 feet",
+    "components": "V, S",
+    "duration": "Instantaneous",
+    "classes": ["class_warmage_2024"],
+    "description": "A bolt of lightning leaps toward a target within range. Make a ranged spell attack. On a hit, the target takes 1d8 Lightning damage, and you can cause the lightning to leap to a second creature within 10 feet of the first for 1d4 Lightning damage."
+  }
+}
