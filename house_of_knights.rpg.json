@@ -1,0 +1,43 @@
+{
+  "type": "Resource",
+  "id": "subclass_warmage_knights_2024",
+  "name": "House of Knights",
+  "plural": "Houses of Knights",
+  "core": false,
+  "stats": {
+    "parent_class": "class_warmage_2024",
+    "description": "Frontline arcane warriors who combine martial weapons, armor, and melee cantrips.",
+    "features": [
+      {
+        "level": 3,
+        "name": "Knight's Training",
+        "description": "You gain proficiency with Medium Armor, Shields, and Martial Weapons, and you can use a weapon as your Arcane Focus."
+      },
+      {
+        "level": 3,
+        "name": "Forceful Strike",
+        "description": "Once per turn when you hit a creature with a melee attack or melee cantrip, you can deal extra Force damage equal to your Intelligence modifier or push the target 5 feet."
+      },
+      {
+        "level": 7,
+        "name": "Tactical Assault",
+        "description": "When you use your Action to cast a Warmage cantrip, you can make one weapon attack as a Bonus Action."
+      },
+      {
+        "level": 10,
+        "name": "Knight's Ward",
+        "description": "You gain a +1 bonus to AC while wearing armor, and you have resistance to damage from Opportunity Attacks."
+      },
+      {
+        "level": 15,
+        "name": "Blade and Cantrip",
+        "description": "When you take the Attack action, you can cast one of your Warmage cantrips in place of one of those attacks."
+      },
+      {
+        "level": 18,
+        "name": "Grandmaster Knight",
+        "description": "Your melee weapon attacks and melee cantrips score a critical hit on a roll of 19 or 20."
+      }
+    ]
+  }
+}
